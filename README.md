@@ -10,6 +10,8 @@
 
 <img alt="Go编程世界" src="./assets/imgs/weixin.jpg" width="270px">
 
+- [test/memorymodel](./test/memorymodel) - [Go 内存模型详解：happens-before 到底保证了什么](https://jianghushinian.cn/2026/12/10/go-memory-model/)
+
 - [test/race](./test/race) - [Go 竞态检测器到底在检测什么？从 data race 到 happens-before](https://jianghushinian.cn/2026/11/21/go-race-detector/)
 
 - [goroutine/leak](./goroutine/leak) - [Go 1.27 新增 goroutine leak profiler：在生产环境中定位 goroutine 泄漏](https://jianghushinian.cn/2026/11/11/goroutine-leak-profiles/)
